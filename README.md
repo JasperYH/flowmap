@@ -69,3 +69,22 @@ git clone https://github.com/jingyuanhu01/flowmap.git
 cd flowmap
 pip install -e .
 ```
+
+## Demonstration and use
+
+Run `tutorial/cell_cycle_tutorial.ipynb` from the repository root. It loads
+`example_data/cell_cycle/cell_cycle_33genes.h5ad`, containing 2,793 cells and
+33 selected cell-cycle genes, fits a two-dimensional FlowMap embedding,
+reconstructs gene-level splines, and plots the embedded velocity field.
+The tutorial includes expected plots and reconstruction scores; see
+https://flowmap.readthedocs.io/en/latest/tutorials/cell_cycle.html.
+
+For your own data, provide matched numeric expression and velocity matrices
+with cells as rows and features as columns to `VectorFieldEmbedder`. Follow
+the tutorial for fitting, velocity mapping and visualization. The core
+method does not require a GPU or other non-standard hardware.
+
+## License
+
+FlowMap is distributed under the MIT License (see `LICENSE`), which permits
+commercial and non-commercial use, modification and redistribution.
